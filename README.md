@@ -31,7 +31,9 @@ skill at the systems that need it most. (And it's so exciting!)
 - Per Scholas (CompTIA A+, EHR/PACS systems, HIPAA/HITECH compliance) (2026)
 - Harvard Medical School — AI in Healthcare: From Strategies to Implementation (2026)
 - B.S. Health Promotion, Coastal Carolina University — Magna Cum Laude
-- CHAI Member
+- Member, International Association of Privacy Professionals (IAPP)
+- Member, Coalition for Health AI (CHAI)
+- Member, Healthcare Information and Management Systems Society (HIMSS)
 
 ---
 
