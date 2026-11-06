@@ -29,6 +29,7 @@ skill at the systems that need it most. (And it's so exciting!)
 
 **Credentials:**
 - Per Scholas (CompTIA A+, EHR/PACS systems, HIPAA/HITECH compliance) (2026)
+- CompTIA A+ Core 1 (220-1201), passed (2026)
 - Harvard Medical School — AI in Healthcare: From Strategies to Implementation (2026)
 - B.S. Health Promotion, Coastal Carolina University — Magna Cum Laude
 - Member, International Association of Privacy Professionals (IAPP)
