@@ -51,7 +51,7 @@ skill at the systems that need it most. (And it's so exciting!)
 
 ## 🌱 Currently Learning
 
-`CompTIA A+` · `HL7 & FHIR Standards` · `NIST AI RMF` · 
+`Cybersecurity` · `HL7 & FHIR Standards` · `NIST AI RMF` · 
 `HIPAA/HITECH` · `FDA AI/ML Device Guidance` · `Algorithmic Bias Auditing`
 
 ---
