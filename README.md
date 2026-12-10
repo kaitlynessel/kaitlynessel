@@ -10,8 +10,8 @@ program design, and growing my hands-on AI evaluation and implementation experie
 
 ## 🔭 What I'm Currently Building
 
-- **AI-Enabled Healthcare IT Technician** training at Per Scholas (CompTIA A+, 
-  EHR/PACS systems, HIPAA/HITECH compliance)
+- **Learning to build harnesses and agentic agents** — including the harness ticketing system
+- **About to publish my first public app**
 - **Independent RLHF & data annotation work** — evaluating AI model outputs for 
   accuracy, bias, and alignment with human values
 - A public **AI governance portfolio** — written case studies applying governance 
